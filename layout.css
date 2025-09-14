@@ -1,0 +1,16 @@
+#sol {
+    background: $surface;
+    height: 100%;
+    width: 1fr;
+}
+
+#sag {
+    background: $boost;
+    height: 100%;
+    width: 1fr;
+}
+
+#alt {
+    background: $panel;
+    height: 3;
+}
